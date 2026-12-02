@@ -14,11 +14,11 @@
         "ios",
         "php"
     ],
-    "homepage": "https://github.com/push-in/pam-native-canvas",
+    "homepage": "https://pamphp.com/packages/native-canvas/",
     "support": {
         "issues": "https://github.com/push-in/pam-native-canvas/issues",
         "source": "https://github.com/push-in/pam-native-canvas",
-        "docs": "https://push-in.github.io/pam-docs/packages/native-canvas/"
+        "docs": "https://pamphp.com/packages/native-canvas/"
     },
     "require": {
         "php": "^8.5",
